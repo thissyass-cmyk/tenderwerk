@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /bedankt.html
+Disallow: /bedankt-alert.html
 
 Sitemap: https://tenderbouw.nl/sitemap.xml
