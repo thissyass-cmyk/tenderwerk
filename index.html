@@ -428,6 +428,18 @@ h3{font-size:21px;line-height:1.2;letter-spacing:-.02em;font-weight:500}
 .huge span{font-size:.16em;letter-spacing:-.03em;margin-left:.15em;line-height:1;color:var(--ink)}
 .zdim{grid-column:1/8;margin-top:44px}
 .zero-sub{grid-column:8/13;margin-top:36px;font-size:clamp(18px,1.6vw,21px);line-height:1.45;color:var(--ink-2)}
+.subs{margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,3.5vw,44px);border-top:1px solid var(--line);row-gap:28px;align-items:start}
+.subs-h{grid-column:1/6}
+.subs-h .lbl{color:var(--accent)}
+.subs-h h3{margin:12px 0 10px;max-width:16em}
+.subs-h p{color:var(--ink-2);font-size:16px;line-height:1.5;max-width:28em}
+.subs-h .lnk{display:inline-block;margin-top:16px}
+.subs-l{grid-column:7/13;list-style:none;display:grid;gap:0}
+.subs-l li{display:grid;gap:4px;padding:14px 0;border-bottom:1px solid var(--hair)}
+.subs-l li:first-child{padding-top:0}
+.subs-l b{font-weight:600;font-size:16px}
+.subs-l span{color:var(--ink-2);font-size:15.5px;line-height:1.5}
+@media (max-width:1000px){.subs-h,.subs-l{grid-column:1/13}}
 .three{margin-top:clamp(56px,7vw,96px);row-gap:var(--gap)}
 .three div{grid-column:span 4;background:#fff;border-radius:var(--r);padding:22px clamp(20px,2.4vw,30px) 30px;box-shadow:0 0 0 1px rgba(26,26,24,.04)}
 .three .lbl{display:block;margin-bottom:34px;color:var(--accent)}
@@ -936,6 +948,19 @@ details[open] .tiers li:nth-child(3) i{animation-delay:.2s}
         <h3>Vastgoedbeheer en MJOP</h3><p>Meerjarenonderhoudsplannen, NEN 2767-conditiemetingen, beheer en bouwkundig advies.</p>
       </div>
     </div>
+    <div class="subs g reveal" id="subsidies">
+      <div class="subs-h">
+        <p class="lbl">Ook subsidies</p>
+        <h3>Investeer je in schoon materieel of verduurzaming?</h3>
+        <p>Dan zoeken wij de regeling die erbij past en vragen we die voor je aan. Ook no cure, no pay: je betaalt 10% van wat je krijgt, en niets als het niet lukt.</p>
+        <a class="lnk" href="#contact">Vraag een subsidiecheck</a>
+      </div>
+      <ul class="subs-l" aria-label="Regelingen">
+        <li><b>EIA en MIA/Vamil</b><span>Extra belastingaftrek op investeringen in energiezuinig of milieuvriendelijk materieel, zoals elektrische machines, laadpunten en zonnepanelen.</span></li>
+        <li><b>Schoon en emissieloos bouwmaterieel</b><span>Een bijdrage in de meerkosten van elektrisch of schoner bouwmaterieel, zodra de regeling opengaat.</span></li>
+        <li><b>WBSO</b><span>Minder loonheffing voor de uren die je besteedt aan het ontwikkelen van nieuwe bouwmethoden of software.</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -1005,6 +1030,7 @@ details[open] .tiers li:nth-child(3) i{animation-delay:.2s}
       <details><summary><span class="qn">05</span><span>Wie maakt de prijs en wie dient in?</span><i class="pm" aria-hidden="true"></i></summary><div class="a"><p>Jij maakt de prijs en tekent het UEA en het inschrijvingsbiljet. Het uploaden regelen wij met jouw volmacht, of je doet het zelf.</p></div></details>
       <details><summary><span class="qn">06</span><span>Welke tenders doen jullie?</span><i class="pm" aria-hidden="true"></i></summary><div class="a"><p>Bouw- en vastgoedopdrachten van gemeenten, provincies, waterschappen, scholen en corporaties, vooral via TenderNed. We starten bij minimaal tien dagen voor de deadline.</p></div></details>
       <details><summary><span class="qn">07</span><span>Werken jullie ook voor mijn concurrent?</span><i class="pm" aria-hidden="true"></i></summary><div class="a"><p>Nee. Per tender schrijven we voor één inschrijver, en je gegevens blijven vertrouwelijk.</p></div></details>
+      <details><summary><span class="qn">08</span><span>Doen jullie ook subsidies?</span><i class="pm" aria-hidden="true"></i></summary><div class="a"><p>Ja, naast tenders. Investeer je in elektrisch of schoner materieel, laadpunten, zonnepanelen of een nieuwe bouwmethode, dan zoeken wij de regeling die past (bijvoorbeeld EIA, MIA/Vamil of WBSO) en doen we de aanvraag. Je betaalt 10% van de toegekende subsidie of van het belastingvoordeel, pas als het is toegekend. Lukt het niet, dan betaal je niets. Let op: voor de EIA en de MIA meld je de investering binnen drie maanden na de opdracht, dus kom op tijd.</p></div></details>
     </div>
   </div>
 </section>
@@ -1041,7 +1067,7 @@ details[open] .tiers li:nth-child(3) i{animation-delay:.2s}
         <div class="field">
           <select id="spec" name="specialisme">
             <option>Taxaties / WOZ / MJOP</option><option>Aannemer B&amp;U</option><option>Installaties</option><option>Infra / GWW</option>
-            <option>Onderhoud / verduurzaming</option><option>Vastgoedbeheer / MJOP</option><option>Bouwadvies / engineering</option><option>Anders</option>
+            <option>Onderhoud / verduurzaming</option><option>Vastgoedbeheer / MJOP</option><option>Bouwadvies / engineering</option><option>Subsidie aanvragen</option><option>Anders</option>
           </select><label for="spec">Vakgebied</label>
         </div>
         <div class="field"><textarea id="bericht" name="bericht" placeholder=" "></textarea><label for="bericht">Bericht (optioneel)</label></div>

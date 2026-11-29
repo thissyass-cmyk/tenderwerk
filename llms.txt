@@ -10,6 +10,7 @@
 - Opdrachtgevers van de tenders: gemeenten, provincies, waterschappen, Rijkswaterstaat, Rijksvastgoedbedrijf, scholen en woningcorporaties, vooral via TenderNed.
 - Tarief (no cure, no pay, excl. btw): gewone opdracht 3,5% tot € 250.000, 2,5% van € 250.000 tot € 1 miljoen, 1,5% daarboven; raamovereenkomst vast € 10.000. Alleen bij gunning en getekend contract.
 - Per tender schrijft Tenderbouw voor één inschrijver.
+- Bijdienst: subsidies en fiscale regelingen voor bouw- en vastgoedbedrijven (EIA, MIA/Vamil, WBSO, schoon en emissieloos bouwmaterieel). No cure, no pay: 10% van de toegekende subsidie of het belastingvoordeel.
 
 ## Pagina's
 - [Home en werkwijze](https://tenderbouw.nl/): wat Tenderbouw doet, voor wie, tarieven en veelgestelde vragen.
