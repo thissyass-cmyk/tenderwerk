@@ -708,16 +708,17 @@ form .btn:disabled{opacity:.6;cursor:default}
       if(pf.querySelector('[name=_honey]').value) return;
       e.preventDefault();
       var btn=$('button[type=submit]',pf); btn.disabled=true; btn.textContent='Versturen…';
-      var fd=new FormData(pf);
-      fetch('https://formsubmit.co/ajax/yasmine@tenderbouw.nl',{method:'POST',headers:{'Accept':'application/json'},body:fd,signal:window.AbortSignal&&AbortSignal.timeout?AbortSignal.timeout(25000):undefined})
+      var fd=new FormData(pf), weg=false;
+      var klaar=function(){ if(!weg){ weg=true; location.href='bedankt-partner.html' } };
+      /* FormSubmit bezorgt de mail wel, maar antwoordt soms pas na een minuut: niet op wachten */
+      var wacht=setTimeout(klaar,8000);
+      fetch('https://ntfy.sh/',{method:'POST',keepalive:true,body:JSON.stringify({topic:'tenderwerk-954d5a72fd85',title:'Nieuwe partneraanmelding',message:'Soort werk: '+(fd.get('soort_werk')||'')+'. De gegevens staan in je mail.',tags:['bell'],priority:4,click:'https://www.icloud.com/mail/'})}).catch(function(){});
+      fetch('https://formsubmit.co/ajax/yasmine@tenderbouw.nl',{method:'POST',keepalive:true,headers:{'Accept':'application/json'},body:fd})
         .then(function(r){return r.json()})
-        .then(function(d){
-          if(String(d.success)!=='true') throw 0;
-          var klaar=function(){ location.href='bedankt-partner.html' };
-          fetch('https://ntfy.sh/',{method:'POST',body:JSON.stringify({topic:'tenderwerk-954d5a72fd85',title:'Nieuwe partneraanmelding',message:'Soort werk: '+(fd.get('soort_werk')||'')+'. De gegevens staan in je mail.',tags:['bell'],priority:4,click:'https://www.icloud.com/mail/'})}).then(klaar,klaar);
-          setTimeout(klaar,3000);
-        })
+        .then(function(d){ if(String(d.success)!=='true') throw 0; klaar() })
         .catch(function(){
+          if(weg) return;
+          clearTimeout(wacht);
           btn.disabled=false; btn.textContent='Verstuur aanmelding';
           var f=$('.fout',pf); if(!f){ f=document.createElement('p'); f.className='fout'; f.setAttribute('role','alert'); pf.appendChild(f) }
           f.textContent='Het versturen is niet gelukt. Probeer het opnieuw of stuur ons een WhatsApp.';
