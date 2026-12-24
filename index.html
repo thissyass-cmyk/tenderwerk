@@ -98,6 +98,10 @@ h3{font-size:21px;line-height:1.2;letter-spacing:-.02em;font-weight:500}
 .nav nav{display:flex;align-items:center;gap:28px}
 .nav nav a:not(.btn){font-size:14px;text-decoration:none;color:var(--ink-2);transition:color .2s ease}
 .nav nav a:not(.btn):hover{color:var(--ink)}
+.nav nav a{white-space:nowrap}
+@media (max-width:900px){.nav nav a[href^="#"]:not(.btn){display:none}}
+@media (max-width:420px){.nav nav a.nav-p{font-size:13px}.nav nav a.btn{padding:0 12px;font-size:13px}}
+@media (max-width:339px){.nav nav a.nav-p{display:none!important}}
 .nav .btn{min-height:38px;padding:0 16px;font-size:14px;border-radius:7px}
 
 /* sections + numbered section header */
@@ -555,7 +559,8 @@ form .btn:disabled{opacity:.6;cursor:default}
   .fbrand{grid-column:1/13}.fcol,.fcol:last-child{grid-column:span 4}
 }
 @media (max-width:700px){
-  .nav nav a:not(.btn){display:none}
+  .nav nav a:not(.btn):not(.nav-p){display:none}
+  .nav nav{gap:12px}
   .guides div{grid-template-columns:repeat(4,minmax(0,1fr))}
   .guides i:nth-child(n+5){display:none}
   .hero-meta{grid-column:1/8}.hero-meta2{grid-column:8/13}
@@ -634,6 +639,7 @@ details[open] .tiers li:nth-child(3) i{animation-delay:.2s}
       <a href="#no-cure-no-pay">No cure, no pay</a>
       <a href="#vragen">Vragen</a>
       <a href="aanbestedingen.html">Aanbestedingen</a>
+      <a class="nav-p" href="partner.html">Partner worden</a>
       <a class="btn" href="#contact">Tendercheck</a>
     </nav>
   </div>
