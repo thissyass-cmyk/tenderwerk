@@ -15,4 +15,5 @@
 ## Pagina's
 - [Home en werkwijze](https://tenderbouw.nl/): wat Tenderbouw doet, voor wie, tarieven en veelgestelde vragen.
 - [Lopende bouwaanbestedingen](https://tenderbouw.nl/aanbestedingen.html): wekelijks bijgewerkt overzicht van losse bouwopdrachten in Nederland, met gratis tenderalert.
+- [Partner worden](https://tenderbouw.nl/partner.html): voor bedrijven en zzp'ers die opdrachten willen uitvoeren waarop Tenderbouw zelf als hoofdaannemer inschrijft.
 - [Privacyverklaring](https://tenderbouw.nl/privacy.html)
