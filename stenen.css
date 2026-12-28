@@ -1,7 +1,6 @@
 /* Tenderbouw: vlakke stenenstijl van het logo (28-12-2026). Geldt voor alle pagina's, geladen na de eigen stijl.
-   Geen roosters, verlopen, schaduwen of ronde hoeken. */
-:root{--ink:#0b3b2d;--ink-2:#4d5f57;--ink-3:#71807a;--mint:#8cc4ae;--mint-soft:#e2ede8;--bg-2:#f6f5f2;--r:0px;--r-s:0px;--r-b:0px;--shadow:none}
-*,*::before,*::after{border-radius:0!important}
+   Geen roosters, verlopen of schaduwen. Knoppen en vlakken licht afgerond, de stenen zelf blijven recht. */
+:root{--ink:#0b3b2d;--ink-2:#4d5f57;--ink-3:#71807a;--mint:#8cc4ae;--mint-soft:#e2ede8;--bg-2:#f6f5f2;--r:20px;--r-s:12px;--r-b:12px;--shadow:none}
 .lbl{text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink-2)}
 
 /* kop met muur, zoals de LinkedIn-banner */
@@ -44,7 +43,7 @@
 .warm .direct,.warm .c-form{box-shadow:none}
 .me-id img{box-shadow:none}
 .terms{gap:6px;border-left:0}
-.terms li{border-right:0;background:var(--bg-2);padding:8px 14px}
+.terms li{border-right:0;border-radius:10px;background:var(--bg-2);padding:8px 14px}
 .pc.dark .pc-s,.pc.dark .pc-f{color:#b9cbc3!important}
 @media (hover:hover){
   .btn:hover{box-shadow:none}
@@ -86,3 +85,9 @@
 
 /* privacy: zelfde steen als de andere pagina's */
 main .lbl>b{display:inline-block;width:20px;height:10px;font-size:0;background:var(--accent)}
+
+/* afronding op de losse pagina's en kleine onderdelen */
+.nav .btn,header a.knop{border-radius:10px}
+.pc{border-radius:16px}
+.kaart,.alert,.box,.card{border-radius:20px}
+.alert input:not([type=checkbox]),.alert select,.alert button,.box .btn{border-radius:12px}
