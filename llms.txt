@@ -14,6 +14,9 @@
 
 ## Pagina's
 - [Home en werkwijze](https://tenderbouw.nl/): wat Tenderbouw doet, voor wie, tarieven en veelgestelde vragen.
+- [Tender laten schrijven](https://tenderbouw.nl/tender-laten-schrijven.html): wat je krijgt, wat het kost en wanneer uitbesteden slim is.
+- [Plan van aanpak voor een aanbesteding](https://tenderbouw.nl/plan-van-aanpak-aanbesteding.html): opbouw, voorbeelden, veelgemaakte fouten, BPKV en EMVI.
+- [Inschrijven op een aanbesteding](https://tenderbouw.nl/inschrijven-op-aanbesteding.html): zeven stappen, documenten, eisen en drempelbedragen 2026-2027.
 - [Lopende bouwaanbestedingen](https://tenderbouw.nl/aanbestedingen.html): wekelijks bijgewerkt overzicht van losse bouwopdrachten in Nederland, met gratis tenderalert.
 - [Partner worden](https://tenderbouw.nl/partner.html): voor bedrijven en zzp'ers die opdrachten willen uitvoeren waarop Tenderbouw zelf als hoofdaannemer inschrijft.
 - [Privacyverklaring](https://tenderbouw.nl/privacy.html)
