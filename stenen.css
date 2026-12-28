@@ -1,0 +1,88 @@
+/* Tenderbouw: vlakke stenenstijl van het logo (28-12-2026). Geldt voor alle pagina's, geladen na de eigen stijl.
+   Geen roosters, verlopen, schaduwen of ronde hoeken. */
+:root{--ink:#0b3b2d;--ink-2:#4d5f57;--ink-3:#71807a;--mint:#8cc4ae;--mint-soft:#e2ede8;--bg-2:#f6f5f2;--r:0px;--r-s:0px;--r-b:0px;--shadow:none}
+*,*::before,*::after{border-radius:0!important}
+.lbl{text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink-2)}
+
+/* kop met muur, zoals de LinkedIn-banner */
+.hero{padding-top:0;background:#fff}
+.hero-top{position:relative;background:var(--bg-2);padding:clamp(48px,6.5vw,92px) 0 clamp(52px,6.5vw,92px);overflow:hidden}
+.hero-top::after{content:"";position:absolute;right:0;bottom:0;width:min(36vw,600px);aspect-ratio:349/191;background:url(logo/muur.svg) right bottom/100% 100% no-repeat}
+.hero-top .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(42px,6.4vw,98px);line-height:1;margin-top:clamp(20px,2.4vw,32px)}
+.hero h1 .acc{color:inherit}
+.hero-meta{grid-column:1/13;padding-top:0}
+.hero-cta{grid-column:1/8;justify-content:flex-start;margin-top:32px}
+.stage{margin-top:clamp(40px,5vw,72px)}
+.reg{background:var(--bg-2)}
+.meter i{background:var(--accent)}
+
+/* sectiekoppen: een steen in plaats van lijn en nummer */
+.sh{padding-top:0}
+.sh::before,.fcols::before{display:none}
+.sh-n,.faq-h .lbl,.c-left .lbl{display:flex;align-items:center;gap:10px}
+.sh-n{padding-top:10px}
+.sh-n span,.faq-h .lbl span,.c-left .lbl span{flex:none;width:20px;height:10px;margin:0;background:var(--accent);font-size:0}
+.faq-h .lbl,.c-left .lbl{border-top:0;padding-top:0}
+
+/* maatlijnen worden twee stenen */
+.dim{height:14px;background:none}
+.dim i{display:none}
+.dim::before,.dim::after{top:0;height:14px;transform:none}
+.dim::before{left:0;right:auto;width:calc(64% - 3px);background:var(--ink)}
+.dim::after{left:auto;right:0;width:calc(36% - 3px);background:var(--accent)}
+.dim span{left:0;bottom:24px;transform:none;color:var(--ink-2)}
+
+/* vlakken */
+.odd.hl strong{color:#f6f5f2}
+.odd.hl p,.odd.hl .lbl,.sector.focus p,.sector.focus .lbl{color:#b9cbc3}
+.odd.hl .dia-bar{box-shadow:inset 0 0 0 1px #6f9486}
+.odd.hl .dia-bar b{background:var(--mint)}
+.odd.hl .dia-bar u{background:#2d5a4b}
+.sector::before,.sector::after{display:none}
+.three div,.faq{box-shadow:none}
+.warm .direct,.warm .c-form{box-shadow:none}
+.me-id img{box-shadow:none}
+.terms{gap:6px;border-left:0}
+.terms li{border-right:0;background:var(--bg-2);padding:8px 14px}
+.pc.dark .pc-s,.pc.dark .pc-f{color:#b9cbc3!important}
+@media (hover:hover){
+  .btn:hover{box-shadow:none}
+  .odd:hover,.sector:hover{transform:none;box-shadow:none}
+}
+
+/* uitleganimatie */
+.screen{background:#fff}
+.v-card,.v-doc{background:var(--bg-2);box-shadow:none}
+.v-medal{box-shadow:none}
+.cap{background:var(--ink)}
+
+@media (max-width:1000px){.hero-sub,.hero-cta{grid-column:1/10}}
+@media (max-width:760px){
+  .hero-top{padding-bottom:calc(54vw * .547 + 36px)}
+  .hero-top::after{width:54vw}
+  .hero-sub,.hero-cta{grid-column:1/13}
+}
+
+/* overzicht aanbestedingen */
+.kop{position:relative;overflow:hidden}
+.kop::after{content:"";position:absolute;right:0;bottom:0;width:min(26vw,400px);aspect-ratio:349/191;background:url(logo/muur.svg) right bottom/100% 100% no-repeat}
+.kop .wrap{position:relative;z-index:1}
+.kop h1 span{color:inherit}
+.kop p{max-width:36em}
+.kaart{border:0;background:var(--bg-2)}
+.groep h2{border-bottom:0;padding-bottom:0}
+.alert h2 span{color:var(--mint)}
+.alert p,.alert label{color:#c9d8d1}
+.alert input,.alert select{background:#0f4737;border-color:#2d6a57}
+@media (max-width:760px){.kop{padding-bottom:calc(54vw * .547 + 28px)}.kop::after{width:54vw}}
+
+/* bedankpagina's */
+.box{box-shadow:none}
+.box .top{text-transform:none;letter-spacing:0;font-size:14px;border-bottom:0;padding-bottom:0}
+.box .top span{display:flex;align-items:center}
+.box .top b{flex:none;width:20px;height:10px;font-size:0;background:var(--accent)}
+.box h1 span{color:inherit}
+
+/* privacy: zelfde steen als de andere pagina's */
+main .lbl>b{display:inline-block;width:20px;height:10px;font-size:0;background:var(--accent)}

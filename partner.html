@@ -20,9 +20,9 @@
 
 :root{
   --bg:#fff; --bg-2:#f6f5f2; --bg-3:#efeee9;
-  --ink:#1a1a18; --ink-2:#5e5d59; --ink-3:#8e8c86;
+  --ink:#0b3b2d; --ink-2:#5e5d59; --ink-3:#8e8c86;
   --line:#dbd9d3; --hair:#ebe9e4;
-  --accent:#0a7c5a; --accent-2:#086a4c; --mint:#3ddc97; --mint-soft:#e3f4ec;
+  --accent:#0a7c5a; --accent-2:#086a4c; --mint:#8cc4ae; --mint-soft:#e3f4ec;
   --r:14px; --r-s:10px; --r-b:8px;
   --font:"Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;
   --gut:clamp(16px,3.2vw,40px); --gap:clamp(12px,2vw,24px); --max:1240px;
@@ -106,20 +106,12 @@ h3{font-size:21px;line-height:1.2;letter-spacing:-.02em;font-weight:500}
 
 /* hero */
 .hero{position:relative;padding:clamp(44px,6.5vw,88px) 0 clamp(72px,9vw,120px);overflow:hidden}
-.guides{position:absolute;inset:0;pointer-events:none;max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
-.guides div{height:100%;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
-.guides i{border-left:1px solid rgba(26,26,24,.04);border-right:1px solid rgba(26,26,24,.04);transform-origin:50% 0}
-.js:not(.still) .guides i{animation:guide 1.4s var(--ease-io) both;animation-delay:calc(var(--i) * 45ms)}
-@keyframes guide{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 .hero .g{position:relative}
 .hero-meta{grid-column:1/5;padding-top:6px}
 .hero-meta2{grid-column:9/13;text-align:right;padding-top:6px;color:var(--accent)}
 .hero h1{grid-column:1/13;margin-top:clamp(36px,5.5vw,72px)}
 .hero-sub{grid-column:1/7}
 .hero-cta{grid-column:7/13;align-self:end;display:flex;gap:16px 28px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:28px}
-.cross{position:absolute;width:15px;height:15px;pointer-events:none}
-.cross::before,.cross::after{content:"";position:absolute;background:var(--ink-3)}
-.cross::before{left:7px;top:0;width:1px;height:15px}.cross::after{top:7px;left:0;height:1px;width:15px}
 
 /* tender register in a soft window */
 .stage{position:relative;margin-top:clamp(56px,7vw,96px);perspective:1600px}
@@ -193,7 +185,6 @@ h3{font-size:21px;line-height:1.2;letter-spacing:-.02em;font-weight:500}
 .steps p{color:var(--ink-2);font-size:16px;max-width:30em;padding-left:42px;max-height:0;overflow:hidden;opacity:0;transition:max-height .5s var(--ease),opacity .4s ease,margin .5s var(--ease)}
 .steps li.on p{max-height:160px;opacity:1;margin-top:12px}
 .panel{grid-column:7/13;position:relative;min-height:420px;border-radius:var(--r);background:#fff;box-shadow:var(--shadow);overflow:hidden}
-.panel::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(26,26,24,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(26,26,24,.035) 1px,transparent 1px);background-size:24px 24px;pointer-events:none}
 .panel .head{position:relative;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--hair);font-size:14px;background:#fff}
 .panel .head b{font-weight:500}
 .scene{position:absolute;inset:50px 0 0;padding:16px 24px;opacity:0;transform:translateY(10px) scale(.99);transition:opacity .45s var(--ease),transform .55s var(--ease);pointer-events:none;font-size:15px;line-height:1.55}
@@ -373,8 +364,6 @@ form .btn:disabled{opacity:.6;cursor:default}
 }
 @media (max-width:700px){
   .nav nav a:not(.btn){display:none}
-  .guides div{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .guides i:nth-child(n+5){display:none}
   .hero-meta{grid-column:1/8}.hero-meta2{grid-column:8/13}
   .hero-sub{grid-column:1/13}
   .sh-n,.sh-b{grid-column:1/13}.sh-n{margin-bottom:32px}
@@ -398,7 +387,6 @@ form .btn:disabled{opacity:.6;cursor:default}
   .zero-sub{grid-column:1/13}
   .fcol,.fcol:last-child{grid-column:span 6}
   .scene-wrap svg{width:160%;max-width:none;margin-left:-38%}
-  .cross{display:none}
   .stage{perspective:none}
 }
 @media (prefers-reduced-motion:reduce){
@@ -418,6 +406,7 @@ form .btn:disabled{opacity:.6;cursor:default}
 .warm .c-form,.warm .direct{background:#fff;box-shadow:var(--shadow)}
 .warm .direct{box-shadow:0 0 0 1px rgba(26,26,24,.05)}
 </style>
+<link rel="stylesheet" href="stenen.css?v=1">
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
@@ -437,10 +426,9 @@ form .btn:disabled{opacity:.6;cursor:default}
 <main id="top">
 
 <section class="hero">
-  <div class="guides" aria-hidden="true"><div><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i></div></div>
+  <div class="hero-top">
   <div class="wrap g">
     <p class="lbl hero-meta reveal">Partner worden</p>
-    <p class="lbl hero-meta2 reveal">Gratis aanmelden</p>
     <h1 class="reveal d1">Jij voert het uit.<br><span class="acc">Wij schrijven in.</span></h1>
     <p class="sub hero-sub reveal d2">Overheden besteden veel werk aan, maar inschrijven kost tijd. Word uitvoerend partner: Tenderbouw schrijft in als hoofdaannemer en jij doet het werk waar je goed in bent.</p>
     <div class="hero-cta reveal d3">
@@ -448,10 +436,10 @@ form .btn:disabled{opacity:.6;cursor:default}
       <a class="lnk" href="#werkwijze">Zo werkt het</a>
     </div>
   </div>
-
+  </div>
   <div class="wrap">
     <div class="stage reveal d2">
-      <span class="cross" style="left:calc(var(--gut) - 22px);top:-22px" aria-hidden="true"></span><span class="cross" style="right:calc(var(--gut) - 22px);top:-22px" aria-hidden="true"></span>
+      
       <div class="reg" id="win">
         <div class="reg-head"><strong>Zo verdelen we het werk</strong><span class="reg-scan done"><span class="sq"></span>Van aanbesteding tot oplevering</span></div>
         <div class="meter" aria-hidden="true"><i id="meter"></i></div>
